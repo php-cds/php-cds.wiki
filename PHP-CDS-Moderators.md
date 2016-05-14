@@ -5,8 +5,8 @@ Moderators in this repositories do not represent any authority. Their job is to:
 3. make sure issue titles are correctly set (`[RFC]` as prefix for RFCs for example).
 4. act as moderator, so discussions don't escalate and the whole discussion is on a human level, where any participant respect each other. 
 5. conciliate between parties.
-6. Summarise votes, link duplicates and hold the repository in a clean state.
-7. close and lock issues where offtopic messages dominate the discussion, open a appropriate new issue with that new topic and link to it.
+6. summarise votes, link duplicates and hold the repository in a clean state.
+7. where offtopic messages dominate the discussion, the moderator should open a appropriate new issue with that new topic and link to it. If necessary the moderator could close or lock the issue when the purpose of the issue is served, so other people aren't bothered with offtopic messages.
 
 It's forbidden in any case to:
 
