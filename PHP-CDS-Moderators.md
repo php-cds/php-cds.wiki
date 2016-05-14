@@ -11,10 +11,10 @@ Moderators in this repositories do not represent any authority. Their job is to:
 
 It's forbidden in any case to:
 
-1. edit messages from other people (except to add formatting like markdown syntax highlighting).
-2. close issues (except when the issue is completely abandoned over one month).
-3. lock issues (except when a) obvious spam is given, b) the issue is closed and offtopic messages appear).
-4. merge pull requests.
+a. edit messages from other people (except to add formatting like markdown syntax highlighting).
+b. close issues (except when 1) the issue is completely abandoned over one month, 2) the question in the issue has been answered).
+c. lock issues (except when 1) obvious spam is given, 2) see 7. ).
+d. merge pull requests.
 
 Please note:
 
